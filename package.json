@@ -1,0 +1,31 @@
+{
+  "name": "photobooth-n8n",
+  "version": "1.0.0",
+  "description": "Photobooth application with n8n workflow integration and Baserow database",
+  "main": "dist/server.js",
+  "scripts": {
+    "start": "npm install && ts-node src/server.ts",
+    "build": "tsc",
+    "dev": "nodemon --exec ts-node src/server.ts",
+    "prod": "npm run build && node dist/server.js"
+  },
+  "dependencies": {
+    "axios": "^1.6.0",
+    "cloudinary": "^2.9.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "form-data": "^4.0.0",
+    "multer": "^1.4.5-lts.1",
+    "openai": "^6.42.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/multer": "^1.4.11",
+    "@types/node": "^20.10.0",
+    "nodemon": "^3.0.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.3.0"
+  }
+}
